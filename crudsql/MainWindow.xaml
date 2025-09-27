@@ -1,0 +1,23 @@
+﻿<Window x:Class="crudsql.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:crudsql"
+        mc:Ignorable="d"
+        Title="Crud SQL - NeptunoC" Height="300" Width="400"
+        Background="#FF1E2A78" WindowStartupLocation="CenterScreen">
+    <Grid>
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+            <TextBlock Text="Gestión de Clientes" 
+                       FontSize="22" Foreground="White" 
+                       HorizontalAlignment="Center"/>
+            <Button Content="📋 Listar Clientes" Width="200" Height="40" 
+                    Background="#FF3B4DCC" Foreground="White"
+                    Click="BtnListar_Click"/>
+            <Button Content="➕ Registrar Cliente" Width="200" Height="40"
+                    Background="#FF3B4DCC" Foreground="White"
+                    Click="BtnRegistrar_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

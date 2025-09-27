@@ -1,0 +1,123 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Alumno\\source\\repos\\crudsql\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2E0AA4E6-6675-4389-B9C6-9440EEBE01B3}|crudsql\\crudsql.csproj|c:\\users\\alumno\\source\\repos\\crudsql\\crudsql\\listarclientes.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E0AA4E6-6675-4389-B9C6-9440EEBE01B3}|crudsql\\crudsql.csproj|solutionrelative:crudsql\\listarclientes.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E0AA4E6-6675-4389-B9C6-9440EEBE01B3}|crudsql\\crudsql.csproj|c:\\users\\alumno\\source\\repos\\crudsql\\crudsql\\registrarcliente.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E0AA4E6-6675-4389-B9C6-9440EEBE01B3}|crudsql\\crudsql.csproj|solutionrelative:crudsql\\registrarcliente.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E0AA4E6-6675-4389-B9C6-9440EEBE01B3}|crudsql\\crudsql.csproj|c:\\users\\alumno\\source\\repos\\crudsql\\crudsql\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E0AA4E6-6675-4389-B9C6-9440EEBE01B3}|crudsql\\crudsql.csproj|solutionrelative:crudsql\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E0AA4E6-6675-4389-B9C6-9440EEBE01B3}|crudsql\\crudsql.csproj|c:\\users\\alumno\\source\\repos\\crudsql\\crudsql\\listarclientes.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2E0AA4E6-6675-4389-B9C6-9440EEBE01B3}|crudsql\\crudsql.csproj|solutionrelative:crudsql\\listarclientes.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E0AA4E6-6675-4389-B9C6-9440EEBE01B3}|crudsql\\crudsql.csproj|c:\\users\\alumno\\source\\repos\\crudsql\\crudsql\\registrarcliente.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2E0AA4E6-6675-4389-B9C6-9440EEBE01B3}|crudsql\\crudsql.csproj|solutionrelative:crudsql\\registrarcliente.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E0AA4E6-6675-4389-B9C6-9440EEBE01B3}|crudsql\\crudsql.csproj|c:\\users\\alumno\\source\\repos\\crudsql\\crudsql\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2E0AA4E6-6675-4389-B9C6-9440EEBE01B3}|crudsql\\crudsql.csproj|solutionrelative:crudsql\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RegistrarCliente.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Alumno\\source\\repos\\crudsql\\crudsql\\RegistrarCliente.xaml.cs",
+              "RelativeDocumentMoniker": "crudsql\\RegistrarCliente.xaml.cs",
+              "ToolTip": "C:\\Users\\Alumno\\source\\repos\\crudsql\\crudsql\\RegistrarCliente.xaml.cs",
+              "RelativeToolTip": "crudsql\\RegistrarCliente.xaml.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwD4AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T14:49:39.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RegistrarCliente.xaml",
+              "DocumentMoniker": "C:\\Users\\Alumno\\source\\repos\\crudsql\\crudsql\\RegistrarCliente.xaml",
+              "RelativeDocumentMoniker": "crudsql\\RegistrarCliente.xaml",
+              "ToolTip": "C:\\Users\\Alumno\\source\\repos\\crudsql\\crudsql\\RegistrarCliente.xaml",
+              "RelativeToolTip": "crudsql\\RegistrarCliente.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-27T14:48:36.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ListarClientes.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Alumno\\source\\repos\\crudsql\\crudsql\\ListarClientes.xaml.cs",
+              "RelativeDocumentMoniker": "crudsql\\ListarClientes.xaml.cs",
+              "ToolTip": "C:\\Users\\Alumno\\source\\repos\\crudsql\\crudsql\\ListarClientes.xaml.cs*",
+              "RelativeToolTip": "crudsql\\ListarClientes.xaml.cs*",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwCgAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T14:47:24.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ListarClientes.xaml",
+              "DocumentMoniker": "C:\\Users\\Alumno\\source\\repos\\crudsql\\crudsql\\ListarClientes.xaml",
+              "RelativeDocumentMoniker": "crudsql\\ListarClientes.xaml",
+              "ToolTip": "C:\\Users\\Alumno\\source\\repos\\crudsql\\crudsql\\ListarClientes.xaml",
+              "RelativeToolTip": "crudsql\\ListarClientes.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-27T14:46:10.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Alumno\\source\\repos\\crudsql\\crudsql\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "crudsql\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Alumno\\source\\repos\\crudsql\\crudsql\\MainWindow.xaml",
+              "RelativeToolTip": "crudsql\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-27T14:13:24.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Alumno\\source\\repos\\crudsql\\crudsql\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "crudsql\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Alumno\\source\\repos\\crudsql\\crudsql\\MainWindow.xaml.cs",
+              "RelativeToolTip": "crudsql\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T14:13:24.469Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
